@@ -31,8 +31,10 @@ function Register() {
   const visible = rows.filter(row => row.name.toLowerCase().includes(query.toLowerCase()));
 
   return <>
-    <small>SEMESTER III / STUDENTS</small>
+    <small>HARIOM MOURYA / SEMESTER III</small>
     <h1>Class register</h1>
+    <p>Public MERN demo. Use fictional data only. Anyone can edit records, and they may reset when the server sleeps.</p>
+    <p><a href="https://github.com/hariommourya/FSD-Semester-III/tree/main/Experiments/12-Student-Management">View source on GitHub</a></p>
     <form onSubmit={event => {
       event.preventDefault();
       refresh(form._id ? 'PUT' : 'POST', form._id, { name: form.name, age: Number(form.age) });
